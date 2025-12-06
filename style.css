@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 40px;
+  background: #222;
+  color: white;
+}
+
+/* SECTIONS */
+section {
+  padding: 20px;
+  margin: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+/* PROJECT CARDS */
+.project-card {
+  padding: 15px;
+  border: 1px solid #ddd;
+  margin: 10px 0;
+  border-radius: 8px;
+}
